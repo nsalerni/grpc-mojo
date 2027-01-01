@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.2.9 - 2027-01-01
+
 - Response messages are gzip-compressed only when the client lists
   `gzip` in `grpc-accept-encoding`. A missing header means identity
   only. Comma-separated values are split, and spaces or tabs around
@@ -15,6 +17,10 @@
   decoded as gzip. The blocking `Server` reports that failure, a bad
   gzip body, and an invalid compressed flag as INTERNAL, matching
   `PollingServer`.
+- Source checkouts and the package test use mojo-net 0.2.8, mojo-http2
+  0.2.10, mojo-tls 0.3.5, and protomojo 0.4.4. Conda lower bounds stay
+  mojo-net and mojo-http2 `>=0.2.7`, mojo-tls `>=0.3.3`, and protomojo
+  `>=0.4.3`. `user-agent` is `grpc-mojo/0.2.9`.
 
 ## 0.2.8 - 2026-10-09
 

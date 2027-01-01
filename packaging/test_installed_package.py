@@ -19,7 +19,7 @@ TEST_TIMEOUT_SECONDS = 5 * 60
 DEPENDENCIES = [
     ("mojo-net", "0.2.8", PACKAGES / "mojo-net"),
     ("protomojo", "0.4.4", PACKAGES / "protomojo"),
-    ("mojo-tls", "0.3.4", PACKAGES / "mojo-tls"),
+    ("mojo-tls", "0.3.5", PACKAGES / "mojo-tls"),
     ("mojo-http2", "0.2.10", PACKAGES / "mojo-http2"),
 ]
 
@@ -159,7 +159,7 @@ def main() -> None:
             index_channel(channel)
 
         artifact = build_package(
-            "grpc-mojo", "0.2.8", ROOT, work / "grpc-mojo", channel
+            "grpc-mojo", "0.2.9", ROOT, work / "grpc-mojo", channel
         )
         test_command = [
             "pixi",
