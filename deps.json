@@ -2,10 +2,10 @@
   "dir": "packages",
   "deps": {
     "mojo-net": {
-      "ref": "v0.2.8"
+      "ref": "v0.2.9"
     },
     "protomojo": {
-      "ref": "v0.4.4"
+      "ref": "v0.4.5"
     },
     "mojo-http2": {
       "ref": "v0.2.10"
