@@ -18,7 +18,7 @@
   gzip body, and an invalid compressed flag as INTERNAL, matching
   `PollingServer`.
 - Source checkouts and the package test use mojo-net 0.2.9, mojo-http2
-  0.2.10, mojo-tls 0.3.5, and protomojo 0.4.5. Conda lower bounds stay
+  0.2.11, mojo-tls 0.3.5, and protomojo 0.4.5. Conda lower bounds stay
   mojo-net and mojo-http2 `>=0.2.7`, mojo-tls `>=0.3.3`, and protomojo
   `>=0.4.3`. `user-agent` is `grpc-mojo/0.2.9`.
 

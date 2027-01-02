@@ -20,7 +20,7 @@ DEPENDENCIES = [
     ("mojo-net", "0.2.9", PACKAGES / "mojo-net"),
     ("protomojo", "0.4.5", PACKAGES / "protomojo"),
     ("mojo-tls", "0.3.5", PACKAGES / "mojo-tls"),
-    ("mojo-http2", "0.2.10", PACKAGES / "mojo-http2"),
+    ("mojo-http2", "0.2.11", PACKAGES / "mojo-http2"),
 ]
 
 
